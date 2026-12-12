@@ -1,0 +1,27 @@
+*{box-sizing:border-box}body{margin:0;font-family:'Trebuchet MS',Arial,sans-serif;background:#e9e7d8;color:#2e3324}
+header{background:#4b5320;color:#f2f0dd;padding:20px 5vw;display:flex;gap:15px;align-items:center}
+.logo{width:54px;height:54px}h1{margin:0;font-size:clamp(23px,4vw,34px);letter-spacing:1px}
+.badge{background:#d9b23c;color:#2e3324;font-size:11px;padding:3px 10px;border-radius:11px;vertical-align:middle}
+main{max-width:980px;margin:auto;padding:24px 5vw 48px}
+.tabs{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:18px}
+.tabs button{padding:12px 20px;border-radius:10px 10px 0 0;border:2px solid #b9bda0;border-bottom:0;background:#dcd9c2;font-weight:800;cursor:pointer}
+.tabs button.active{background:#fff}
+.panel{background:#fff;border:2px solid #b9bda0;border-radius:0 14px 14px 14px;padding:24px}
+.panel[hidden]{display:none}
+textarea,input[type=text]{width:100%;padding:14px;border:1px solid #b9bda0;border-radius:10px;font-size:17px;font-family:inherit}
+.out{background:#f4f3e6;border-left:5px solid #4b5320;padding:16px;border-radius:0 10px 10px 0;margin-top:16px;line-height:1.9;font-size:17px;min-height:58px;word-break:break-word}
+.out b{color:#4b5320}
+button.act{background:#4b5320;color:#fff;border:0;border-radius:9px;padding:12px 19px;font-weight:800;cursor:pointer;margin-top:13px}
+button.alt{background:#e4e1cb;color:#2e3324}
+.err{color:#a02c1c;font-weight:700;min-height:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:11px;margin-top:8px}
+.cell{border:1px solid #cfd2b6;background:#f8f7ec;border-radius:11px;padding:13px;text-align:center;cursor:pointer}
+.cell:hover{background:#eef0da}.cell .L{font-size:27px;font-weight:900;color:#4b5320}.cell .W{font-weight:700}
+.cell .P{color:#7a7d64;font-size:12px}
+.quizQ{font-size:24px;font-weight:800;text-align:center;margin:10px 0 18px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.opts button{padding:16px;border-radius:11px;border:2px solid #b9bda0;background:#f8f7ec;font-size:17px;font-weight:700;cursor:pointer}
+.opts button.right{background:#dceccb;border-color:#5b8a3c}.opts button.wrong{background:#f6d8d2;border-color:#b04a38}
+.score{text-align:center;color:#5c6046;font-weight:700}
+footer{text-align:center;padding:24px;color:#7a7d64;font-size:13px}
+@media(max-width:540px){.opts{grid-template-columns:1fr}}
