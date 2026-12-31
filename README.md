@@ -27,7 +27,7 @@ Convert text to NATO phonetic spelling, decode NATO words back to text, browse t
 
 ```mermaid
 flowchart LR
-    A[User] --> B[16 NATO Alphabet (Beginner)]
+    A[User] --> B["16 NATO Alphabet (Beginner)"]
     B --> C[Core Features]
     C --> D[Result]
 ```
